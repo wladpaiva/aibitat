@@ -213,6 +213,10 @@ export function myPlugin(): AIbitatPlugin {
 - `experimental_webBrowsing`: Adds a `web-browsing` function to the chat that
   enable agents to search and navigate on the internet. NOTE: this plugin is
   experimental and may not work as expected.
+- `flooSandbox`: Adds a `floo-sandbox` function to the chat that lets agents
+  run shell commands in an isolated [Floo](https://getfloo.com) sandbox and
+  read back stdout, stderr and the exit code. Requires a `FLOO_KEY`
+  environment variable. See `examples/floo-sandbox.ts`.
 
 ### Life cycle
 
